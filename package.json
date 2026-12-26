@@ -4,7 +4,15 @@
   "description": "Run dependency-ordered JavaScript tasks with a concurrency limit",
   "type": "module",
   "exports": "./index.js",
-  "files": ["index.js", "examples"],
-  "scripts": { "test": "node --test" },
-  "engines": { "node": ">=22" }
+  "files": [
+    "index.js",
+    "examples"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
 }
